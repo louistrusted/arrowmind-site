@@ -1,0 +1,4 @@
+# app-ads.txt voor Arrowmind.
+# Dit bestand moet in de HOOFDMAP van je ontwikkelaarswebsite staan, bijvoorbeeld
+# https://louistrusted.github.io/app-ads.txt (niet in een submap). Zie store/admob.md.
+google.com, pub-6066921762370146, DIRECT, f08c47fec0942fa0
